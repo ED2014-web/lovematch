@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LoveMatch — Questionnaire</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>LoveMatch</h1>
+      <p>Réponds aux questions et découvre avec qui tu es compatible 💘</p>
+    </header>
+
+    <section id="signup">
+      <label for="name">Ton pseudo</label>
+      <input id="name" type="text" placeholder="Ex : Alex" />
+      <button id="startBtn">Commencer le questionnaire</button>
+    </section>
+
+    <form id="questionForm" class="hidden">
+      <div id="questions"></div>
+      <div class="actions">
+        <button type="submit" id="submitAnswers">Envoyer et comparer</button>
+      </div>
+    </form>
+
+    <section id="results" class="hidden">
+      <h2>Résultats</h2>
+      <div id="compatibilitySummary"></div>
+      <h3>Top correspondances</h3>
+      <ul id="topList"></ul>
+      <button id="retake">Refaire le questionnaire</button>
+    </section>
+
+    <footer>
+      <small>Prototype — backend Node.js avec JSON (lowdb)</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
